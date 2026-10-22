@@ -1,0 +1,13 @@
+build-*/
+shaders/*.spv
+imgui.ini
+
+# Файлы Visual Studio
+.vs/
+*.vsidx
+*.vcxproj.user
+*.suo
+Debug/
+Release/
+x64/
+x86/
